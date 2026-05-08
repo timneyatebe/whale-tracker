@@ -1,0 +1,22 @@
+{
+  "name": "whale-tracker",
+  "version": "1.0.0",
+  "description": "On-chain whale transaction tracker for BTC and ETH with Telegram alerts",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["bitcoin", "ethereum", "whale", "onchain", "telegram", "typescript"],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.4.3"
+  }
+}
